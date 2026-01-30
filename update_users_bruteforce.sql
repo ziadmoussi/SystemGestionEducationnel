@@ -1,0 +1,3 @@
+ALTER TABLE users
+ADD COLUMN tentatives_echouees INT DEFAULT 0,
+ADD COLUMN date_deblocage DATETIME DEFAULT NULL;

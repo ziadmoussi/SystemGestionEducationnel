@@ -1,0 +1,456 @@
+/* Professional Academic Modules Styling - Midnight Theme */
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #020617;
+}
+
+.dashboard-main {
+    flex: 1;
+    margin-left: 280px;
+    padding: 2.5rem;
+    max-width: 1400px;
+}
+
+.header-text h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.header-text p {
+    color: var(--text-secondary);
+}
+
+/* Profiles, Classes, Programs styles were updated previously in Academic.css. 
+   Adding missing refinements for Courses, Homeworks and Absences. */
+
+.course-search-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.85rem 1.5rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 14px;
+    margin-bottom: 2.5rem;
+}
+
+.course-search-bar input {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+}
+
+.courses-list-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.course-expandable-card {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.course-expandable-card.active {
+    background: rgba(255, 255, 255, 0.05);
+    transform: scale(1.005);
+}
+
+.course-main-info {
+    padding: 1.75rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    cursor: pointer;
+}
+
+.course-brand-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--primary) 0%, #312e81 100%);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.course-text-meta h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.course-subtitle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+}
+
+.course-subtitle .dot {
+    color: rgba(255, 255, 255, 0.1);
+}
+
+.expand-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    transition: transform 0.3s;
+}
+
+.expand-btn.is-expanded {
+    transform: rotate(90deg);
+    color: var(--primary-light);
+}
+
+.course-details-expand {
+    padding: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.course-desc-box label {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--primary-light);
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.course-desc-box p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.resources-section {
+    margin-top: 2rem;
+}
+
+.resources-section h4 {
+    font-size: 0.95rem;
+    margin-bottom: 1.25rem;
+}
+
+.resources-grid-pro {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1rem;
+}
+
+.resource-pro-item {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 1rem;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.res-info-pro {
+    flex: 1;
+}
+
+.res-title-text {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.1rem;
+}
+
+.res-subtitle-text {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.res-download-btn {
+    padding: 0.5rem;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+    transition: all 0.2s;
+}
+
+.res-download-btn:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* Homework Grid Refined */
+.homework-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.homework-card {
+    padding: 2.25rem !important;
+}
+
+.hw-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.hw-course {
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--primary-light);
+    display: block;
+}
+
+.hw-status {
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.hw-status.pending {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--warning);
+}
+
+.hw-status.submitted {
+    background: rgba(99, 102, 241, 0.1);
+    color: var(--primary-light);
+}
+
+.hw-status.graded {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success);
+}
+
+.hw-description {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.hw-meta {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* Presence Section */
+.presence-overview {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.overview-card {
+    flex: 1;
+    padding: 2rem;
+    border-radius: 24px;
+    max-width: 350px;
+}
+
+.big-rate {
+    font-size: 3.5rem;
+    font-weight: 900;
+    display: block;
+    margin: 1rem 0;
+}
+
+.rate-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.rate-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%);
+}
+
+.mini-stats-grid {
+    flex: 2;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.ms-card {
+    padding: 1.5rem;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.ms-card h3 {
+    font-size: 2rem;
+    margin-top: 0.5rem;
+}
+
+.pro-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pro-table th {
+    padding: 1.5rem;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.02);
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.pro-table td {
+    padding: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.date-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: white;
+    font-weight: 600;
+}
+
+.attendance-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+/* Teacher Specific Views */
+.teacher-hw-view {
+    margin-top: 2rem;
+}
+
+.note-badge {
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.note-badge.success {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success);
+}
+
+.note-badge.pending {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+}
+
+.courses-selection-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.course-select-card {
+    padding: 2rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.course-select-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+.attendance-sheet {
+    margin-top: 2rem;
+    padding: 2rem;
+}
+
+.sheet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.students-attendance-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.student-attendance-row {
+    padding: 1rem 1.5rem;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.student-attendance-row:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.s-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.s-avatar {
+    width: 36px;
+    height: 36px;
+    background: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.status-pill.present {
+    color: var(--success);
+}
+
+.status-pill.absent {
+    color: var(--error);
+}
+
+.status-pill.retard {
+    color: var(--warning);
+}

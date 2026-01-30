@@ -1,0 +1,20 @@
+# Dépendances Node.js (Frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Build Java (Backend)
+backend/target/
+backend/*.log
+backend/.mvn/wrapper/maven-wrapper.jar
+**/*.class
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Système
+.DS_Store
+Thumbs.db

@@ -1,0 +1,160 @@
+.auth-page {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background: #020617;
+    overflow: hidden;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.auth-visual-side {
+    flex: 1.2;
+    background-image: url('C:/Users/IPTECH/.gemini/antigravity/brain/4e96dcf4-fd2c-42a3-b481-468d2e7c0721/academic_building_dark_1769456748118.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 4rem;
+}
+
+.visual-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(2, 6, 23, 0.95) 0%, rgba(67, 56, 202, 0.3) 100%);
+}
+
+.visual-content {
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+    color: white;
+}
+
+.academic-badge {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.visual-content h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    letter-spacing: -1px;
+}
+
+.visual-content p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.6;
+    margin-bottom: 3rem;
+}
+
+.visual-features {
+    display: flex;
+    gap: 2rem;
+}
+
+.v-feature {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.v-feature span {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Form Side */
+.auth-form-side {
+    flex: 0.8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #020617;
+    padding: 3rem;
+}
+
+.form-container-pro {
+    width: 100%;
+    max-width: 400px;
+}
+
+.mobile-logo {
+    display: none;
+    margin-bottom: 2rem;
+}
+
+.auth-header-pro {
+    margin-bottom: 3rem;
+}
+
+.auth-header-pro h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.75rem;
+}
+
+.auth-header-pro p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.auth-footer-pro {
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.footer-links a {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: var(--primary-light);
+}
+
+.footer-links .dot {
+    color: rgba(255, 255, 255, 0.1);
+}
+
+.copyright {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 1024px) {
+    .auth-visual-side {
+        display: none;
+    }
+
+    .auth-form-side {
+        flex: 1;
+    }
+
+    .mobile-logo {
+        display: block;
+    }
+}
